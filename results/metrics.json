@@ -1,0 +1,89 @@
+{
+ "lora": {
+  "n": 300,
+  "exec_acc": 0.5567,
+  "valid_rate": 0.99,
+  "exact_match": 0.52,
+  "by_steps": {
+   "1": {
+    "n": 164,
+    "exec_acc": 0.6341
+   },
+   "2": {
+    "n": 105,
+    "exec_acc": 0.581
+   },
+   "3": {
+    "n": 19,
+    "exec_acc": 0.1053
+   },
+   "4": {
+    "n": 3,
+    "exec_acc": 0.0
+   },
+   "5": {
+    "n": 9,
+    "exec_acc": 0.0
+   }
+  },
+  "minutes": 12.5
+ },
+ "base_few": {
+  "n": 300,
+  "exec_acc": 0.02,
+  "valid_rate": 0.1133,
+  "exact_match": 0.0167,
+  "by_steps": {
+   "1": {
+    "n": 164,
+    "exec_acc": 0.0244
+   },
+   "2": {
+    "n": 105,
+    "exec_acc": 0.019
+   },
+   "3": {
+    "n": 19,
+    "exec_acc": 0.0
+   },
+   "4": {
+    "n": 3,
+    "exec_acc": 0.0
+   },
+   "5": {
+    "n": 9,
+    "exec_acc": 0.0
+   }
+  },
+  "minutes": 17.9
+ },
+ "base_zero": {
+  "n": 300,
+  "exec_acc": 0.01,
+  "valid_rate": 0.0367,
+  "exact_match": 0.01,
+  "by_steps": {
+   "1": {
+    "n": 164,
+    "exec_acc": 0.0183
+   },
+   "2": {
+    "n": 105,
+    "exec_acc": 0.0
+   },
+   "3": {
+    "n": 19,
+    "exec_acc": 0.0
+   },
+   "4": {
+    "n": 3,
+    "exec_acc": 0.0
+   },
+   "5": {
+    "n": 9,
+    "exec_acc": 0.0
+   }
+  },
+  "minutes": 15.6
+ }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/raw/
+results/eval_stdout.log
+results/train_stdout.log
+models/
